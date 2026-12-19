@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://beingrealfrank.github.io/fileforge/sitemap-index.xml
